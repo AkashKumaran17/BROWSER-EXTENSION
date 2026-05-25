@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suspicious Site | BrowserGuard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="fullscreen-page warning-page">
+  <div class="overlay-pattern"></div>
+  <div class="alert-container">
+    <div class="icon-wrapper alert-warning">
+      <i class="fas fa-exclamation-circle pulse-warning"></i>
+    </div>
+    <h1 class="alert-title">Suspicious Site Ahead</h1>
+    <p class="alert-desc">This website exhibits suspicious characteristics. It may not be safe to proceed.</p>
+
+    <div class="threat-details warning-details">
+      <h3>Suspicious Indicators:</h3>
+      <ul id="warning-reasons">
+        <li><i class="fas fa-question-circle" style="color:var(--accent-warning)"></i> Suspicious URL pattern detected</li>
+      </ul>
+    </div>
+
+    <div class="url-display">
+      <span class="label">Target URL:</span>
+      <code id="warning-url">...</code>
+    </div>
+
+    <div class="action-buttons">
+      <button id="backBtn" class="btn btn-warning"><i class="fas fa-arrow-left"></i> Go Back to Safety</button>
+      <button id="proceedBtn" class="btn btn-outline">Continue to Site</button>
+    </div>
+  </div>
+
+  <script src="warning.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Access Blocked | BrowserGuard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="fullscreen-page block-page">
+
+  <!-- Animated background elements -->
+  <div class="block-bg-glow"></div>
+  <div class="block-scanlines"></div>
+  <div class="block-grid-overlay"></div>
+
+  <div class="alert-container block-container">
+
+    <!-- Pulsing danger icon -->
+    <div class="block-icon-wrapper">
+      <div class="block-icon-ring ring-1"></div>
+      <div class="block-icon-ring ring-2"></div>
+      <div class="block-icon-ring ring-3"></div>
+      <div class="block-icon-center">
+        <i class="fas fa-shield-virus"></i>
+      </div>
+    </div>
+
+    <div class="block-badge">
+      <i class="fas fa-ban"></i> THREAT BLOCKED — BrowserGuard
+    </div>
+
+    <h1 class="alert-title block-title">Malicious Site Blocked</h1>
+    <p class="alert-desc block-desc">
+      BrowserGuard has intercepted this request to protect your device and data.
+      This site has been confirmed as <strong>malicious</strong> — do not proceed.
+    </p>
+
+    <!-- Dynamic threat reasons (filled by block.js) -->
+    <div class="threat-details block-threat-details">
+      <h3><i class="fas fa-biohazard"></i> Identified Threats</h3>
+      <ul id="threat-list">
+        <li><i class="fas fa-virus" style="color:var(--accent-danger)"></i> Malicious site detected</li>
+      </ul>
+    </div>
+
+    <!-- Blocked URL -->
+    <div class="url-display block-url-display">
+      <span class="label"><i class="fas fa-link"></i> Blocked URL</span>
+      <code id="blocked-url">...</code>
+    </div>
+
+    <!-- Threat score meter -->
+    <div class="threat-score-wrap">
+      <div class="threat-score-label">
+        <span>Threat Level</span>
+        <span id="score-value" class="score-num">—</span>
+      </div>
+      <div class="threat-score-bar">
+        <div id="score-bar-fill" class="score-bar-fill"></div>
+      </div>
+    </div>
+
+    <!-- Action buttons — NO "Proceed Anyway" -->
+    <div class="action-buttons block-actions">
+      <button id="backBtn" class="btn btn-primary block-back-btn">
+        <i class="fas fa-shield-alt"></i> Return to Safety
+      </button>
+      <button id="closeBtn" class="btn btn-danger-exit">
+        <i class="fas fa-times"></i> Close Tab
+      </button>
+    </div>
+
+  </div>
+
+  <script src="block.js"></script>
+</body>
+</html>
